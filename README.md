@@ -3,6 +3,8 @@ Math-CS @ UC San Diego '27 · Tutor, DSC 198 · prev. AI Engineering Intern at P
 
 I build ML systems and AI-powered apps: sports models, recommenders, RAG and LLM workflows. Open to AI/ML engineering roles for 2027.
 
+- 🏀 [nba-game-predictor](https://github.com/pushtishah11/nba-game-predictor): picks NBA winners from team strength, form, rest and who's playing. 66.5% walk-forward vs 56% for always picking home ([live picks](https://pushtishah11.github.io/nba-game-predictor/) · [write-up](https://pushtishah11.github.io/nba-game-predictor/writeup.html))
+- 👗 [visual-fashion-recommender](https://github.com/pushtishah11/visual-fashion-recommender): BPR + CLIP image embeddings on Amazon fashion, and where images actually help ([try Closet](https://closet-fashion-recommender.streamlit.app))
 - 🎙️ [voice-input-demo](https://github.com/pushtishah11/voice-input-demo): speech-to-text for iPhone Safari ([live](https://pushtishah11.github.io/voice-input-demo/))
 - 🌿 [Thyma](https://github.com/pushtishah11/thyma) *(in progress)*: hormonal-health dashboard for PCOS and thyroid, with food and supplement logging (React + TypeScript, FastAPI)
 - 🤖 [networking-followup-automation-n8n](https://github.com/pushtishah11/networking-followup-automation-n8n): n8n + Gemini workflow that drafts follow-up emails
