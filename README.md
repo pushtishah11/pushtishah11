@@ -1,7 +1,7 @@
 ### Hi, I'm Pushti 👋
-Math-CS @ UC San Diego · AI Engineering Intern at Paramount / CBS News (summer 2026)
+Math-CS @ UC San Diego '27 · Tutor, DSC 198 · prev. AI Engineering Intern at Paramount / CBS News
 
-I build AI-powered web apps, lately voice input and LLM workflows.
+I build ML systems and AI-powered apps: sports models, recommenders, RAG and LLM workflows. Open to AI/ML engineering roles for 2027.
 
 - 🎙️ [voice-input-demo](https://github.com/pushtishah11/voice-input-demo): speech-to-text for iPhone Safari ([live](https://pushtishah11.github.io/voice-input-demo/))
 - 🌿 [Thyma](https://github.com/pushtishah11/thyma) *(in progress)*: hormonal-health dashboard for PCOS and thyroid, with food and supplement logging (React + TypeScript, FastAPI)
